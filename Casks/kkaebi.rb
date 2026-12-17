@@ -5,7 +5,7 @@ cask "kkaebi" do
   url "https://github.com/dj258255/kkaebi/releases/download/v#{version}/Kkaebi-#{version}.dmg"
   name "Kkaebi"
   name "깨비"
-  desc "Terminal emulator that reads Ghostty config and handles Korean input"
+  desc "Terminal emulator with reliable Korean input"
   homepage "https://github.com/dj258255/kkaebi"
 
   livecheck do
