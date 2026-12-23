@@ -16,4 +16,4 @@ brew install --cask kkaebi      # brew install kkaebi 도 같습니다
 - 올리기: `brew upgrade --cask kkaebi`
 - 소스에서 빌드하려면 저장소의 `scripts/bundle-macos.sh --install`을 씁니다. 전에 있던 소스 빌드 formula `kkaebi`는 0.136.0 뒤에 없앴습니다(깔아 두었다면 `brew uninstall --formula kkaebi` 뒤 위 명령으로).
 
-2026-12-23에 이 저장소를 `dj258255`에서 `bot-loop` 조직으로 옮겼습니다. 그 전에 옛 주소로 받았으면 그대로 써도 됩니다(GitHub가 옛 주소를 넘겨 줍니다).
+2026-12-23에 이 저장소를 `dj258255`에서 `bot-loop` 조직으로 옮겼습니다. 그 전에 `dj258255/tap`으로 받았으면 Homebrew가 다음 갱신 때 tap 이름을 `bot-loop/tap`으로 바꾸는데, 새 이름은 믿는 tap이 아니라서 `brew upgrade --cask kkaebi`가 거절됩니다. 한 번만 `brew trust --tap bot-loop/tap`을 하세요.
